@@ -5,10 +5,28 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link rel="icon" href="data:," />
     <title>XiaoBao World · 小宝成长小世界</title>
-    <script type="module" crossorigin src="/xiaobao-world-web/assets/index-B84aZCad.js"></script>
+    <script type="module" crossorigin src="/xiaobao-world-web/assets/index-iTjUS-Lu.js"></script>
     <link rel="stylesheet" crossorigin href="/xiaobao-world-web/assets/index-D5jedeHq.css">
   </head>
   <body>
+    <style>
+      #splash { position:fixed; inset:0; z-index:2147483647; display:grid; place-items:center; align-content:center;
+        background:radial-gradient(ellipse at 50% 42%, #fff7dc, #a9e6fb 78%); color:#335272; font:15px/1.6 system-ui,sans-serif }
+      #splash svg { width:104px; height:104px; margin-bottom:18px; color:#f58459; animation:splashMotion 1.5s ease-in-out infinite alternate }
+      #splash strong { font-size:clamp(22px,6vw,32px); letter-spacing:.08em; margin-bottom:8px }
+      #splash a { position:absolute; top:calc(50% + 120px); color:inherit; visibility:hidden; animation:splashRetry 0s 15s forwards }
+      @keyframes splashMotion { to { transform:translateY(-7px) } }
+      @keyframes splashRetry { to { visibility:visible } }
+      @media (prefers-reduced-motion: reduce) { #splash svg { animation:none } }
+    </style>
+    <div id="splash" role="status">
+      <svg viewBox="0 0 100 100" aria-hidden="true" fill="currentColor" stroke="currentColor" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+        <path fill="#fff" d="M20 75V58a30 30 0 0 1 60 0V75Z"/><path stroke="#f9c54d" stroke-width="7" d="M30 74V58a20 20 0 0 1 40 0V74"/><path fill="#fff" stroke="#fff" d="M11 81a8 8 0 0 1 0-16a12 12 0 0 1 23 0a8 8 0 0 1 0 16ZM66 81a8 8 0 0 1 0-16a12 12 0 0 1 23 0a8 8 0 0 1 0 16Z"/>
+      </svg>
+      <strong>小宝成长小世界</strong>
+      <span>正在唤醒幼儿园…</span>
+      <a href="">加载太久？重新打开</a>
+    </div>
     <main id="app"></main>
   </body>
 </html>
